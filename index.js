@@ -139,3 +139,14 @@ function triggerConfetti() {
         })
     }
 }
+
+// Expose functions globally for inline HTML event handlers
+window.addHome1 = addHome1
+window.addHome2 = addHome2
+window.addHome3 = addHome3
+window.addAway1 = addAway1
+window.addAway2 = addAway2
+window.addAway3 = addAway3
+window.addHomeFoul = addHomeFoul
+window.addAwayFoul = addAwayFoul
+window.newGameBtn = newGameBtn
