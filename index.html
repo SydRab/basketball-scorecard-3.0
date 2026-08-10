@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <div class="teams-container">
+      <div id="home-team">
+          <h3>HOME</h3>
+          <div class="scorebox" id="home-score">0</div>
+          <div class="btn-group">
+            <button onclick="addHome1()">+1</button>
+            <button onclick="addHome2()">+2</button>
+            <button onclick="addHome3()">+3</button>
+          </div>
+          <div class="foul-box">
+            <p>FOULS: <span id="home-fouls">0</span></p>
+            <button onclick="addHomeFoul()">+1 Foul</button>
+          </div>
+      </div>
+      <div id="away-team">
+          <h3>AWAY</h3>
+            <div class="scorebox" id="away-score">0</div>
+            <div class="btn-group">
+              <button onclick="addAway1()">+1</button>
+              <button onclick="addAway2()">+2</button>
+              <button onclick="addAway3()">+3</button>
+            </div>
+          <div class="foul-box">
+            <p>FOULS: <span id="away-fouls">0</span></p>
+            <button onclick="addAwayFoul()">+1 Foul</button>
+          </div>
+      </div>
+    </div>
+    <div id="stretchGoals">
+      <button id="newGame" onclick="newGameBtn()">NEW GAME</button>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  </body>
+</html>
